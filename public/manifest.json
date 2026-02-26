@@ -1,0 +1,17 @@
+{
+  "name": "Sickle Cell Life Tracker",
+  "short_name": "SCLT",
+  "description": "Understand your sickle cell risk. Make informed decisions. Protect your family.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#E3F2FD",
+  "theme_color": "#1E40AF",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

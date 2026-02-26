@@ -1,0 +1,3 @@
+- [x] Create components/counseling-section.tsx with locked/unlocked states, payment modal, and doctor chat interface
+- [x] Edit app/results/page.tsx to import and render CounselingSection
+- [x] Test the component by running dev server and verifying functionality
